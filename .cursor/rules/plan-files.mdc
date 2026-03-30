@@ -1,0 +1,30 @@
+---
+description: PlanOS artifact conventions — preserves phase structure when editing plan documents
+globs: plans/**/*.md
+alwaysApply: false
+---
+
+# PlanOS Phase Artifacts
+
+Files in `plans/` are PlanOS phase artifacts. Each is an input to the next phase skill.
+
+## File Conventions
+
+- Filename prefix determines phase: `00-` through `07-`
+- Do not rename, reorder, or merge phase files
+- Preserve all section headers — downstream skills parse them by name
+- Do not summarize or truncate existing content when appending
+- `STATUS.yaml` in each plan directory is machine-managed — do not edit manually
+
+## Phase Map
+
+| File | Phase | Purpose |
+|------|-------|---------|
+| `00-intake.md` | 0 — Intake | Mode classification, scope, prior work |
+| `01-context.md` | 1 — Context | Architecture map, constraints, dependencies |
+| `02-challenge.md` | 2 — Challenge | Critical evaluation, failure modes, falsifiable claims |
+| `03-requirements.md` | 3 — Requirements | Atomic testable requirements (R1, R2...) |
+| `04-implementation.md` | 4 — Implementation | Units with file paths, tasks, tests |
+| `05-validation.md` | 5 — Validation | CEO / Design / Engineering review verdicts |
+| `06-deep-dive.md` | 6 — Deep Dive | Confidence gap scoring, targeted improvement |
+| `07-handoff.md` | 7 — Handoff | Summary, implementation order, next actions |
