@@ -28,6 +28,22 @@ Clone the repo and open it directly in Cursor. All skills and rules are already 
 git clone https://github.com/madmatvey/cursor-plan-os
 ```
 
+### Option C — Install for your user via Cursor Chat commands
+
+Use this when you want PlanOS available as user-level skills across projects.
+
+In Cursor Chat, run:
+
+```text
+/create-skill  Help me create this skill set for Cursor for my user from @https://github.com/madmatvey/cursor-plan-os
+```
+
+Then add the rule from this repo into Cursor **User Settings** (AI rules):
+
+```text
+Add the rule from @https://github.com/madmatvey/cursor-plan-os.git to my Cursor User Settings rules.
+```
+
 ## Updating
 
 ### If you used Option A (installed into a project)
@@ -55,6 +71,10 @@ git pull
 ```
 
 Reload Cursor after pulling.
+
+### If you used Option C (user-level skills and rules)
+
+Re-run the same two Cursor Chat commands so your user skills and user rules match the latest repository version.
 
 ## Quick Start
 
